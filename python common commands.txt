@@ -1,0 +1,13 @@
+Installing python package from requirements.txt: pip install -r requirements.txt
+
+Directly generate requirements.txt file from installed packages with version: pip freeze > requirements.txt
+
+Activate virtual environments: virtual-env-name/Scripts/activate
+
+commnad to create virtual environemt with name my_venv: python -m venv my_venv
+
+Create vitual environment using specific python version: py -3.9 -m venv my_venv
+
+installed Python versions: py -o
+
+check version inconsistency for pip: pip check

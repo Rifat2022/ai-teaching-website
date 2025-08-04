@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+ai_env/
+
+# VS Code settings
+.vscode/
+
+# macOS and Windows system files
+.DS_Store
+Thumbs.db
+
+# Python environment
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Test/coverage outputs
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.cache
+.pytest_cache/
+
+# Logs and local envs
+*.log
+.env
+.env.*
+
+# Mypy & Pyright
+.mypy_cache/
+.pyright/
+
+# Pydantic compiled cache
+__pydantic__/ 
+
+# FastAPI Swagger cache (if exists)
+.openapi.json
+
+# Database
+*.db
+*.sqlite3
